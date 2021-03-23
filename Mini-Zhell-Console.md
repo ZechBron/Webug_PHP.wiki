@@ -11,7 +11,7 @@ Upload this to the website you want to hack or you've already hacked.
 
 ## Mini Zhell Console v0.6
 
-[![Version 0.6]()](Info)
+[![Version 0.6](https://github.com/ZechBron/Webug_PHP/blob/zCh/v0.6.JPG)](https://github.com/ZechBron/Webug_PHP/)
 
 ### Execute Commands + Shell (or any file) Uploader
 
